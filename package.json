@@ -1,0 +1,24 @@
+{
+  "name": "todo-api-express",
+  "version": "1.0.0",
+  "description": "Simple Express.js REST API for a todo app with full CRUD operations",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "express",
+    "todo",
+    "api",
+    "rest"
+  ],
+  "author": "GitHub Agent",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
